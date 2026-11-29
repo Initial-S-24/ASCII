@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>INITIAL — terminal playground</title>
+<title>INI7IAL — terminal playground</title>
 <style>
 :root { --green:#79ff9a; --dim:#3b9a56; --bg:#050807; --line:#163322; }
 *{box-sizing:border-box}
@@ -30,21 +30,21 @@ a{color:var(--green)}
 </head>
 <body>
 <div class="wrap">
-<header><span><span class="dot"></span>SYSTEM ONLINE</span><span>INITIAL v1.0</span></header>
+<header><span><span class="dot"></span>SYSTEM ONLINE</span><span>INI7IAL v1.0</span></header>
 <section class="hero">
 <pre class="logo">
-  _____ _   _ _____ _____ ___ ___  _   _
- |_   _| \ | |_   _|_   _|_ _/ _ \| \ | |
-   | | |  \| | | |   | |  | | | | |  \| |
-   | | | |\  | | |   | |  | | |_| | |\  |
-   |_| |_| \_| |_|   |_| |___\___/|_| \_|
+ ___ _   _ ___ _____ ___ ___ _    _
+|_ _| \ | |_ _|_   _|_ _|_ _| |  | |
+ | | |  \| | |  | |  | | | | |  | |
+ | | | |\  | |  | |  | | | | |__| |
+|___|_| \_|___| |_| |___|___|____|_|
 </pre>
 <div class="tag">a tiny terminal on the internet_</div>
 </section>
 <div class="panel">
-<div class="panel-head">initial@initial:~ — interactive shell</div>
+<div class="panel-head">ini7ial@ini7ial:~ — interactive shell</div>
 <div id="output" aria-live="polite"></div>
-<div class="prompt"><label for="cmd">initial@initial:~$</label><input id="cmd" autocomplete="off" spellcheck="false" autofocus placeholder="type help and press enter"></div>
+<div class="prompt"><label for="cmd">ini7ial@ini7ial:~$</label><input id="cmd" autocomplete="off" spellcheck="false" autofocus placeholder="type help and press enter"></div>
 </div>
 <footer>Made of pixels, text & curiosity.</footer>
 </div>
@@ -75,10 +75,10 @@ skull:`  .-.
 function line(text='',cls=''){const el=document.createElement('div');el.className='line '+cls;el.textContent=text;output.append(el);output.scrollTop=output.scrollHeight}
 function command(raw){
  const c=raw.trim(), parts=c.split(/\s+/), name=parts[0]?.toLowerCase(), arg=parts.slice(1).join(' ');
- line('initial@initial:~$ '+c,'muted');
+ line('ini7ial@ini7ial:~$ '+c,'muted');
  switch(name){
  case 'help': line('Commands: help, about, art, cat, heart, ghost, skull, echo <text>, date, clear, whoami, matrix');line('Tip: try the secret command.');break;
- case 'about':line('INITIAL is a little playground made from text, pixels and JavaScript.');break;
+ case 'about':line('INI7IAL is a little playground made from text, pixels and JavaScript.');break;
  case 'whoami':line('You are visiting as a guest. Welcome.');break;
  case 'art':{const keys=Object.keys(art);line(art[keys[Math.floor(Math.random()*keys.length)]]);break}
  case 'cat':case 'heart':case 'ghost':case 'skull':line(art[name]);break;
@@ -92,7 +92,7 @@ function command(raw){
  }
 }
 function boot(){
- line('Initializing INITIAL...','muted');
+ line('Initializing INI7IAL...','muted');
  line('Loading text-based interface [OK]','muted');
  line('Connecting to imaginary mainframe [OK]','muted');
  line('');
